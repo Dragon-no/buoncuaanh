@@ -2,17 +2,17 @@
 #!desc=zaidepbuon
 
 [Script]
-revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/hachlo/locket_gold_test/refs/heads/Module/Locket.js, requires-body=true, max-size=-1, timeout=60
-deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/hachlo/locket_gold_test/refs/heads/Module/del_header.js, timeout=60
-locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/hachlo/locket_gold_test/refs/heads/Module/Locket_Unlocked_Clean.js, requires-body=true, max-size=-1, timeout=60
-locket_rc_us = type=http-request, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/namespaces\/firebase:fetch, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/hachlo/locket_gold_test/refs/heads/Module/Locket_rc_us.js, timeout=10
-pb_own_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://hachlo.github.io/photobooth/Locket_PB_Own.js
-pb_own_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://hachlo.github.io/photobooth/Locket_PB_Own.js
-cap_own_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/generateCaption,requires-body=1,max-size=0,script-path=https://hachlo.github.io/photobooth/Locket_Caption_Own.js
-cap_own_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/generateCaption,requires-body=1,max-size=0,script-path=https://hachlo.github.io/photobooth/Locket_Caption_Own.js
-cf_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/(createFilter|getFilters|(?i:[^?\/]*(delete|remove|update|rename|edit)[^?\/]*(filter|look|style)[^?\/]*)),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/hachlo/photobooth/refs/heads/main/Locket_CreateFilter.js
-cf_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/(createFilter|getFilters|(?i:[^?\/]*(delete|remove|update|rename|edit)[^?\/]*(filter|look|style)[^?\/]*)),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/hachlo/photobooth/refs/heads/main/Locket_CreateFilter.js
-rc_rt = type=http-request,pattern=^https:\/\/firebaseremoteconfigrealtime\.googleapis\.com\/.*streamFetchInvalidation,requires-body=0,max-size=0,script-path=https://raw.githubusercontent.com/hachlo/photobooth/refs/heads/main/Locket_RC_Realtime.js
+revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket.js, requires-body=true, max-size=-1, timeout=60
+deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/del_header.js, timeout=60
+locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_Unlocked_Clean.js, requires-body=true, max-size=-1, timeout=60
+locket_rc_us = type=http-request, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/namespaces\/firebase:fetch, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_rc_us.js, timeout=10
+pb_own_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_PB_Own.js
+pb_own_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_PB_Own.js
+cap_own_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/generateCaption,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_Caption_Own.js
+cap_own_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/generateCaption,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_Caption_Own.js
+cf_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/(createFilter|getFilters|(?i:[^?\/]*(delete|remove|update|rename|edit)[^?\/]*(filter|look|style)[^?\/]*)),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_CreateFilter.js
+cf_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/(createFilter|getFilters|(?i:[^?\/]*(delete|remove|update|rename|edit)[^?\/]*(filter|look|style)[^?\/]*)),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_CreateFilter.js
+rc_rt = type=http-request,pattern=^https:\/\/firebaseremoteconfigrealtime\.googleapis\.com\/.*streamFetchInvalidation,requires-body=0,max-size=0,script-path=https://raw.githubusercontent.com/Dragon-no/buoncuaanh/main/Locket_RC_Realtime.js
 
 [URL Rewrite]
 ^https:\/\/api\.locketcamera\.com\/assets\/(?:frames|filters)\/(my_[^?]*)(?:\?.*)?$ https://hachlo.github.io/photobooth/$1 302
